@@ -1,0 +1,19 @@
+#Log files
+*.log
+#Compiled Python byteconde files
+*.pyc
+#The directory where Python stores compiled bytecode
+__pychache__/
+#The default SQLite database file used during development.
+db.sqlite3
+#The directory for user-uploaded media files.
+media/
+#The file used to store environment variables and secrets.
+.env
+#A file that may contain local, non-versioned settings.
+local_settings.py
+#Directories for your Python virtual environment.
+venv/, env/
+
+#IDE and Operating System Files
+.vscode/: Files for Visual Studio Code settings.
